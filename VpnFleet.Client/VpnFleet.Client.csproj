@@ -1,4 +1,4 @@
-<Project Sdk="Oadm.Plugin.Sdk/5.1.0">
+<Project Sdk="Oadm.Plugin.Sdk/5.6.0">
   <!-- The client part: VpnFleet.Client.dll in the same plugin folder as the server part. -->
   <PropertyGroup>
     <OadmPluginId>mo3he.vpn-fleet</OadmPluginId>
