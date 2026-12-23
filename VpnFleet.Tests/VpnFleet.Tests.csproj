@@ -19,7 +19,7 @@
     <Using Include="Xunit" />
     <PackageReference Include="Oadm.Sdk.Client" Version="5.1.0" />
     <!-- A fake camera, device and the server's plugin contexts (NuGet: Oadm.Sdk.Testing). -->
-    <PackageReference Include="Oadm.Sdk.Testing" Version="5.1.0" />
+    <PackageReference Include="Oadm.Sdk.Testing" Version="5.6.0" />
     <ProjectReference Include="..\VpnFleet\VpnFleet.csproj" />
     <ProjectReference Include="..\VpnFleet.Client\VpnFleet.Client.csproj" />
   </ItemGroup>
